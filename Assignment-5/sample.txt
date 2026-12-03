@@ -1,0 +1,3 @@
+Python file handling example.
+Welcome to programming.
+Line three has numbers 123 and symbols @#.
